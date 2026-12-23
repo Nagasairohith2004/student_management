@@ -2,3 +2,4 @@ fastapi
 uvicorn
 stramlit
 requests
+pandas
